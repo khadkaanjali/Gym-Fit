@@ -484,7 +484,7 @@ $calories_burned = mysqli_fetch_assoc($calories_result);
                             ?>
                         </div>
                     </div>
-                    <div class="stat-icon"></div>
+                    <!-- <div class="stat-icon"></div> -->
                 </div>
                 
                 <?php if ($current_membership): ?>
@@ -561,7 +561,7 @@ $calories_burned = mysqli_fetch_assoc($calories_result);
                         <div class="stat-title">ATTENDANCE THIS MONTH</div>
                         <div class="stat-value"><?php echo $attendance_month['attendance_count'] ?? 0; ?> days</div>
                     </div>
-                    <div class="stat-icon"></div>
+                    <!-- <div class="stat-icon">hello</div> -->
                 </div>
                 <div class="stat-details">
                     <?php 
@@ -582,7 +582,7 @@ $calories_burned = mysqli_fetch_assoc($calories_result);
                         <div class="stat-title">WORKOUT STREAK</div>
                         <div class="stat-value"><?php echo $streak_data['streak_length'] ?? 0; ?> days</div>
                     </div>
-                    <div class="stat-icon"></div>
+                    <!-- <div class="stat-icon"></div> -->
                 </div>
                 <div class="stat-details">
                     <?php if ($streak_data && $streak_data['last_workout']): ?>
@@ -616,7 +616,7 @@ $calories_burned = mysqli_fetch_assoc($calories_result);
                             ?>
                         </div>
                     </div>
-                    <div class="stat-icon"></div>
+                    <!-- <div class="stat-icon"></div> -->
                 </div>
                 <div class="stat-details">
                     <?php if ($last_visit['last_visit']): ?>
